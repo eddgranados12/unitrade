@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UniTrade – Conectando estudiantes, compartiendo conocimiento</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════ NAVBAR ═══════════════════════════ -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <div class="logo-icon">
+          <i class="fas fa-graduation-cap"></i>
+        </div>
+        <span>UniTrade</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#inicio" class="nav-link active">Inicio</a>
+        <a href="#asesorias" class="nav-link">Asesorías</a>
+        <a href="#intercambio" class="nav-link">Intercambio</a>
+        <a href="#nosotros" class="nav-link">Nosotros</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#" class="btn btn-outline">Iniciar sesión</a>
+        <a href="#" class="btn btn-primary">Regístrate</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#inicio">Inicio</a>
+      <a href="#asesorias">Asesorías</a>
+      <a href="#intercambio">Intercambio</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+      <a href="#" class="btn btn-outline">Iniciar sesión</a>
+      <a href="#" class="btn btn-primary">Regístrate</a>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
+  <section class="hero" id="inicio">
+    <div class="container hero-grid">
+      <div class="hero-content" data-animate>
+        <div class="hero-badge">
+          <i class="fas fa-bolt"></i> La plataforma estudiantil #1 en México
+        </div>
+        <h1 class="hero-title">
+          Conectando estudiantes,<br />
+          <span class="gradient-text">compartiendo conocimiento.</span>
+        </h1>
+        <p class="hero-desc">
+          UniTrade es la plataforma donde puedes encontrar asesorías académicas y intercambiar materiales escolares de forma fácil, segura y confiable. Miles de estudiantes ya están aprendiendo juntos.
+        </p>
+        <div class="hero-cta">
+          <a href="#asesorias" class="btn btn-primary btn-lg">
+            <i class="fas fa-search"></i> Buscar asesorías
+          </a>
+          <a href="#intercambio" class="btn btn-outline btn-lg">
+            <i class="fas fa-exchange-alt"></i> Ir a intercambio
+          </a>
+        </div>
+        <div class="hero-trust">
+          <div class="trust-item">
+            <i class="fas fa-shield-alt"></i>
+            <span>Seguro y confiable</span>
+          </div>
+          <div class="trust-item">
+            <i class="fas fa-users"></i>
+            <span>Comunidad estudiantil</span>
+          </div>
+          <div class="trust-item">
+            <i class="fas fa-book-open"></i>
+            <span>Aprende y comparte</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-animate-delay>
+        <div class="hero-blob"></div>
+        <div class="hero-image-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800&q=80"
+            alt="Estudiantes colaborando"
+            class="hero-photo"
+          />
+          <!-- Floating cards -->
+          <div class="float-card float-card--top">
+            <div class="float-card__icon green"><i class="fas fa-star"></i></div>
+            <div>
+              <strong>4.8/5</strong>
+              <small>Calificación promedio</small>
+            </div>
+          </div>
+          <div class="float-card float-card--mid">
+            <div class="float-card__icon blue"><i class="fas fa-graduation-cap"></i></div>
+            <div>
+              <strong>+800</strong>
+              <small>Asesorías realizadas</small>
+            </div>
+          </div>
+          <div class="float-card float-card--bot">
+            <div class="float-card__icon purple"><i class="fas fa-comments"></i></div>
+            <div>
+              <strong>Chat en vivo</strong>
+              <small>Respuesta inmediata</small>
+            </div>
+          </div>
+        </div>
+        <!-- Decorative icons -->
+        <div class="deco-icon deco-1"><i class="fas fa-book"></i></div>
+        <div class="deco-icon deco-2"><i class="fas fa-atom"></i></div>
+        <div class="deco-icon deco-3"><i class="fas fa-calculator"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FEATURE CARDS ═══════════════════════════ -->
+  <section class="features" id="servicios">
+    <div class="container">
+      <div class="features-grid">
+
+        <div class="feature-card" data-animate>
+          <div class="feature-icon blue">
+            <i class="fas fa-chalkboard-teacher"></i>
+          </div>
+          <div class="feature-body">
+            <h3>Asesorías académicas</h3>
+            <p>Encuentra estudiantes expertos en diferentes materias que pueden ayudarte a mejorar tu rendimiento académico. Sesiones personalizadas a tu ritmo.</p>
+            <a href="#asesorias" class="feature-link blue-link">Explorar asesorías <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="feature-card" data-animate>
+          <div class="feature-icon green">
+            <i class="fas fa-exchange-alt"></i>
+          </div>
+          <div class="feature-body">
+            <h3>Intercambio de materiales</h3>
+            <p>Publica o encuentra libros, apuntes y otros materiales que ya no usas o que necesitas para tus clases. Ahorra dinero y ayuda a otros.</p>
+            <a href="#intercambio" class="feature-link green-link">Ir a intercambio <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <div class="feature-card" data-animate>
+          <div class="feature-icon purple">
+            <i class="fas fa-users"></i>
+          </div>
+          <div class="feature-body">
+            <h3>Comunidad UniTrade</h3>
+            <p>Únete a nuestra comunidad estudiantil, conecta con otros estudiantes y comparte conocimiento. Crece académicamente con apoyo de tus pares.</p>
+            <a href="#nosotros" class="feature-link purple-link">Conocer más <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ HOW IT WORKS ═══════════════════════════ -->
+  <section class="how-it-works" id="como-funciona">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <span class="section-label">Simple y rápido</span>
+        <h2>¿Cómo funciona UniTrade?</h2>
+        <p>En cuatro pasos sencillos ya formas parte de la comunidad más activa de estudiantes en México.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step" data-animate>
+          <div class="step-icon step-blue">
+            <i class="fas fa-user-plus"></i>
+            <span class="step-number">1</span>
+          </div>
+          <div class="step-connector"></div>
+          <h4>Regístrate</h4>
+          <p>Crea tu cuenta gratis en pocos pasos. Solo necesitas tu correo universitario.</p>
+        </div>
+        <div class="step" data-animate>
+          <div class="step-icon step-green">
+            <i class="fas fa-search"></i>
+            <span class="step-number">2</span>
+          </div>
+          <div class="step-connector"></div>
+          <h4>Explora</h4>
+          <p>Busca asesorías o materiales que necesites según tu universidad y materia.</p>
+        </div>
+        <div class="step" data-animate>
+          <div class="step-icon step-orange">
+            <i class="fas fa-comments"></i>
+            <span class="step-number">3</span>
+          </div>
+          <div class="step-connector"></div>
+          <h4>Conecta</h4>
+          <p>Comunícate con otros estudiantes fácilmente a través de nuestro chat integrado.</p>
+        </div>
+        <div class="step" data-animate>
+          <div class="step-icon step-purple">
+            <i class="fas fa-handshake"></i>
+            <span class="step-number">4</span>
+          </div>
+          <h4>Comparte y aprende</h4>
+          <p>Intercambia materiales o recibe la asesoría que necesitas y mejora tu desempeño.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ ASESORÍAS SECTION ═══════════════════════════ -->
+  <section class="asesorias-section" id="asesorias">
+    <div class="container">
+      <div class="split-section">
+        <div class="split-content" data-animate>
+          <span class="section-label">Aprende más rápido</span>
+          <h2>Asesorías académicas <span class="gradient-text">personalizadas</span></h2>
+          <p>Conectamos a estudiantes que dominan una materia con quienes necesitan apoyo. Sesiones en vivo, flexibles y asequibles.</p>
+          <ul class="check-list">
+            <li><i class="fas fa-check-circle"></i> Asesorías en Matemáticas, Física, Química, Programación y más</li>
+            <li><i class="fas fa-check-circle"></i> Sesiones 1 a 1 o en grupos pequeños</li>
+            <li><i class="fas fa-check-circle"></i> Horarios flexibles adaptados a tu agenda</li>
+            <li><i class="fas fa-check-circle"></i> Asesores calificados y verificados por la comunidad</li>
+            <li><i class="fas fa-check-circle"></i> Chat, videollamada o sesión presencial</li>
+          </ul>
+          <a href="#" class="btn btn-primary btn-lg">Buscar asesores <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="split-cards" data-animate-delay>
+          <div class="advisor-card">
+            <div class="advisor-avatar" style="background:#EFF6FF">
+              <i class="fas fa-user-graduate" style="color:#2563EB"></i>
+            </div>
+            <div class="advisor-info">
+              <strong>Carlos M.</strong>
+              <small>Ingeniería en Sistemas · UNAM</small>
+              <div class="advisor-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                <span>5.0</span>
+              </div>
+            </div>
+            <span class="advisor-badge">Programación</span>
+          </div>
+          <div class="advisor-card">
+            <div class="advisor-avatar" style="background:#F0FDF4">
+              <i class="fas fa-user-graduate" style="color:#16A34A"></i>
+            </div>
+            <div class="advisor-info">
+              <strong>Ana R.</strong>
+              <small>Química Industrial · IPN</small>
+              <div class="advisor-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                <span>4.8</span>
+              </div>
+            </div>
+            <span class="advisor-badge green">Química</span>
+          </div>
+          <div class="advisor-card">
+            <div class="advisor-avatar" style="background:#FFF7ED">
+              <i class="fas fa-user-graduate" style="color:#EA580C"></i>
+            </div>
+            <div class="advisor-info">
+              <strong>Luis T.</strong>
+              <small>Matemáticas · ITESM</small>
+              <div class="advisor-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                <span>4.9</span>
+              </div>
+            </div>
+            <span class="advisor-badge orange">Matemáticas</span>
+          </div>
+          <div class="advisor-card">
+            <div class="advisor-avatar" style="background:#FAF5FF">
+              <i class="fas fa-user-graduate" style="color:#7C3AED"></i>
+            </div>
+            <div class="advisor-info">
+              <strong>Sofía P.</strong>
+              <small>Derecho · UAM</small>
+              <div class="advisor-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                <span>5.0</span>
+              </div>
+            </div>
+            <span class="advisor-badge purple">Derecho</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ INTERCAMBIO SECTION ═══════════════════════════ -->
+  <section class="intercambio-section" id="intercambio">
+    <div class="container">
+      <div class="split-section reverse">
+        <div class="split-cards materials-grid" data-animate>
+          <div class="material-card">
+            <div class="material-icon"><i class="fas fa-book"></i></div>
+            <div>
+              <strong>Cálculo Diferencial</strong>
+              <small>Stewart, 7ma edición</small>
+            </div>
+            <span class="material-status available">Disponible</span>
+          </div>
+          <div class="material-card">
+            <div class="material-icon blue-icon"><i class="fas fa-file-alt"></i></div>
+            <div>
+              <strong>Apuntes de Física II</strong>
+              <small>UNAM · Semestre 2024</small>
+            </div>
+            <span class="material-status available">Disponible</span>
+          </div>
+          <div class="material-card">
+            <div class="material-icon green-icon"><i class="fas fa-laptop-code"></i></div>
+            <div>
+              <strong>Programación en Python</strong>
+              <small>Guía completa + ejercicios</small>
+            </div>
+            <span class="material-status exchange">Intercambio</span>
+          </div>
+          <div class="material-card">
+            <div class="material-icon purple-icon"><i class="fas fa-flask"></i></div>
+            <div>
+              <strong>Manual de Laboratorio</strong>
+              <small>Química Orgánica · IPN</small>
+            </div>
+            <span class="material-status available">Disponible</span>
+          </div>
+          <div class="material-card">
+            <div class="material-icon orange-icon"><i class="fas fa-chart-bar"></i></div>
+            <div>
+              <strong>Estadística Inferencial</strong>
+              <small>Walpole, 9na edición</small>
+            </div>
+            <span class="material-status exchange">Intercambio</span>
+          </div>
+          <div class="material-card">
+            <div class="material-icon"><i class="fas fa-pencil-ruler"></i></div>
+            <div>
+              <strong>Geometría Analítica</strong>
+              <small>Lehmann · Con ejercicios resueltos</small>
+            </div>
+            <span class="material-status available">Disponible</span>
+          </div>
+        </div>
+        <div class="split-content" data-animate-delay>
+          <span class="section-label">Ahorra y comparte</span>
+          <h2>Intercambio de <span class="gradient-text">materiales</span></h2>
+          <p>¿Tienes libros, apuntes o materiales que ya no usas? Publícalos y encuentra lo que necesitas para tus clases sin gastar de más.</p>
+          <ul class="check-list">
+            <li><i class="fas fa-check-circle"></i> Libros de texto nuevos y de segunda mano</li>
+            <li><i class="fas fa-check-circle"></i> Apuntes y resúmenes por materia y universidad</li>
+            <li><i class="fas fa-check-circle"></i> Guías de estudio y ejercicios resueltos</li>
+            <li><i class="fas fa-check-circle"></i> Intercambio, préstamo o venta directa</li>
+            <li><i class="fas fa-check-circle"></i> Búsqueda por universidad, carrera y semestre</li>
+          </ul>
+          <a href="#" class="btn btn-primary btn-lg">Ver materiales <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ TESTIMONIALS ═══════════════════════════ -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header" data-animate>
+        <span class="section-label">Lo que dicen de nosotros</span>
+        <h2>Historias reales de estudiantes</h2>
+        <p>Miles de estudiantes ya mejoraron su desempeño académico gracias a UniTrade.</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card" data-animate>
+          <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+          <p>"Gracias a UniTrade encontré un asesor increíble de Cálculo. Pasé de reprobar a sacar 9. Totalmente recomendado para cualquier estudiante universitario."</p>
+          <div class="testimonial-author">
+            <div class="t-avatar blue">MG</div>
+            <div>
+              <strong>María G.</strong>
+              <small>Ingeniería Civil · UNAM</small>
+            </div>
+            <div class="t-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card featured" data-animate>
+          <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+          <p>"Vendí mis libros del semestre pasado en minutos y encontré los que necesitaba a mitad de precio. La plataforma es súper fácil de usar y la comunidad es muy activa."</p>
+          <div class="testimonial-author">
+            <div class="t-avatar green">JR</div>
+            <div>
+              <strong>Jorge R.</strong>
+              <small>Administración · ITESM</small>
+            </div>
+            <div class="t-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card" data-animate>
+          <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+          <p>"Soy asesora en UniTrade y ha sido una experiencia increíble. No solo ayudo a otros estudiantes, también refuerzo mis propios conocimientos y genero ingresos extra."</p>
+          <div class="testimonial-author">
+            <div class="t-avatar purple">LP</div>
+            <div>
+              <strong>Laura P.</strong>
+              <small>Física · UAM</small>
+            </div>
+            <div class="t-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ ABOUT / NOSOTROS ═══════════════════════════ -->
+  <section class="nosotros" id="nosotros">
+    <div class="container">
+      <div class="split-section">
+        <div class="split-content" data-animate>
+          <span class="section-label">Nuestra misión</span>
+          <h2>Democratizando la <span class="gradient-text">educación</span> universitaria</h2>
+          <p>UniTrade nació de la idea de que el conocimiento debe compartirse. Somos estudiantes que entendemos los retos académicos de primera mano y creamos la solución que necesitábamos.</p>
+          <p>Nuestra plataforma es completamente estudiantil: los asesores son tus compañeros de universidad, los materiales vienen de quienes ya pasaron por lo que tú estás viviendo hoy.</p>
+          <div class="about-stats">
+            <div class="about-stat">
+              <strong>2022</strong>
+              <small>Año de fundación</small>
+            </div>
+            <div class="about-stat">
+              <strong>15+</strong>
+              <small>Universidades activas</small>
+            </div>
+            <div class="about-stat">
+              <strong>50+</strong>
+              <small>Materias disponibles</small>
+            </div>
+          </div>
+        </div>
+        <div class="nosotros-visual" data-animate-delay>
+          <div class="values-grid">
+            <div class="value-card">
+              <div class="value-icon"><i class="fas fa-shield-alt"></i></div>
+              <h4>Confianza</h4>
+              <p>Todos nuestros asesores son verificados. Tu seguridad es nuestra prioridad.</p>
+            </div>
+            <div class="value-card">
+              <div class="value-icon green-icon-sm"><i class="fas fa-heart"></i></div>
+              <h4>Comunidad</h4>
+              <p>Somos más que una app: somos una red de apoyo estudiantil real.</p>
+            </div>
+            <div class="value-card">
+              <div class="value-icon orange-icon-sm"><i class="fas fa-lightbulb"></i></div>
+              <h4>Innovación</h4>
+              <p>Mejoramos constantemente para ofrecerte la mejor experiencia académica.</p>
+            </div>
+            <div class="value-card">
+              <div class="value-icon purple-icon-sm"><i class="fas fa-hand-holding-heart"></i></div>
+              <h4>Accesibilidad</h4>
+              <p>Educación de calidad sin importar tu situación económica.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ STATS BAR ═══════════════════════════ -->
+  <section class="stats-bar">
+    <div class="container stats-grid">
+      <div class="stat-item" data-animate>
+        <i class="fas fa-users"></i>
+        <strong class="counter" data-target="2500">0</strong>
+        <span>Estudiantes registrados</span>
+      </div>
+      <div class="stat-item" data-animate>
+        <i class="fas fa-book"></i>
+        <strong class="counter" data-target="1200">0</strong>
+        <span>Materiales intercambiados</span>
+      </div>
+      <div class="stat-item" data-animate>
+        <i class="fas fa-chalkboard-teacher"></i>
+        <strong class="counter" data-target="800">0</strong>
+        <span>Asesorías realizadas</span>
+      </div>
+      <div class="stat-item" data-animate>
+        <i class="fas fa-star"></i>
+        <strong>4.8/5</strong>
+        <span>Calificación promedio</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ CTA BANNER ═══════════════════════════ -->
+  <section class="cta-banner" id="contacto">
+    <div class="container cta-inner" data-animate>
+      <div class="cta-text">
+        <h2>¿Listo para mejorar tu rendimiento académico?</h2>
+        <p>Únete a más de 2,500 estudiantes que ya están aprendiendo, compartiendo y creciendo con UniTrade. Es gratis y solo toma un minuto.</p>
+      </div>
+      <div class="cta-actions">
+        <a href="#" class="btn btn-white btn-lg">
+          <i class="fas fa-rocket"></i> Crear cuenta gratis
+        </a>
+        <a href="#" class="btn btn-outline-white btn-lg">
+          <i class="fas fa-envelope"></i> Contáctanos
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ CONTACT SECTION ═══════════════════════════ -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="split-section">
+        <div class="split-content" data-animate>
+          <span class="section-label">Escríbenos</span>
+          <h2>¿Tienes dudas? <span class="gradient-text">Contáctanos</span></h2>
+          <p>Nuestro equipo está listo para ayudarte. Responderemos a tu mensaje en menos de 24 horas.</p>
+          <div class="contact-info">
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <strong>Correo</strong>
+                <small>hola@unitrade.mx</small>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon green-ci"><i class="fab fa-whatsapp"></i></div>
+              <div>
+                <strong>WhatsApp</strong>
+                <small>+52 55 1234 5678</small>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon purple-ci"><i class="fab fa-instagram"></i></div>
+              <div>
+                <strong>Instagram</strong>
+                <small>@unitrade.mx</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" data-animate-delay>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Nombre completo</label>
+              <input type="text" placeholder="Tu nombre" />
+            </div>
+            <div class="form-group">
+              <label>Universidad</label>
+              <input type="text" placeholder="Tu universidad" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Correo electrónico</label>
+            <input type="email" placeholder="tu@correo.com" />
+          </div>
+          <div class="form-group">
+            <label>¿En qué te podemos ayudar?</label>
+            <select>
+              <option value="">Selecciona una opción</option>
+              <option>Busco asesoría académica</option>
+              <option>Quiero intercambiar materiales</option>
+              <option>Quiero ser asesor</option>
+              <option>Tengo un problema técnico</option>
+              <option>Otro</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Mensaje</label>
+            <textarea rows="4" placeholder="Cuéntanos más sobre lo que necesitas..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fas fa-paper-plane"></i> Enviar mensaje
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo logo-white">
+          <div class="logo-icon"><i class="fas fa-graduation-cap"></i></div>
+          <span>UniTrade</span>
+        </a>
+        <p>Conectando estudiantes, compartiendo conocimiento. La plataforma estudiantil más confiable de México.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h5>Plataforma</h5>
+        <ul>
+          <li><a href="#">Asesorías académicas</a></li>
+          <li><a href="#">Intercambio de materiales</a></li>
+          <li><a href="#">Comunidad</a></li>
+          <li><a href="#">Cómo funciona</a></li>
+          <li><a href="#">Conviértete en asesor</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h5>Compañía</h5>
+        <ul>
+          <li><a href="#">Nosotros</a></li>
+          <li><a href="#">Blog educativo</a></li>
+          <li><a href="#">Prensa</a></li>
+          <li><a href="#">Trabaja con nosotros</a></li>
+          <li><a href="#">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h5>Legal</h5>
+        <ul>
+          <li><a href="#">Términos de uso</a></li>
+          <li><a href="#">Política de privacidad</a></li>
+          <li><a href="#">Cookies</a></li>
+          <li><a href="#">Seguridad</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2026 UniTrade. Todos los derechos reservados. Hecho con <i class="fas fa-heart" style="color:#EF4444"></i> para estudiantes mexicanos.</p>
+        <div class="footer-badges">
+          <span><i class="fas fa-shield-alt"></i> Plataforma segura</span>
+          <span><i class="fas fa-lock"></i> Datos protegidos</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Volver arriba">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
